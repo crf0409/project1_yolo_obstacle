@@ -1,0 +1,43 @@
+{
+  "dataset": "nuScenes mini-val",
+  "total_frames": 81,
+  "total_detections": 1107,
+  "avg_inference_ms": 56.0,
+  "fps": 17.8,
+  "dynamic_obstacles": {
+    "car": 833,
+    "person": 161,
+    "truck": 30,
+    "bicycle": 10,
+    "motorcycle": 31
+  },
+  "static_obstacles": {
+    "traffic light": 31
+  },
+  "model_comparison": {
+    "yolo11n": {
+      "params_M": 2.6,
+      "avg_time_ms": 22.2,
+      "fps": 45.0,
+      "detections": 18
+    },
+    "yolo11s": {
+      "params_M": 9.5,
+      "avg_time_ms": 23.4,
+      "fps": 42.8,
+      "detections": 19
+    },
+    "yolo11m": {
+      "params_M": 20.1,
+      "avg_time_ms": 25.2,
+      "fps": 39.6,
+      "detections": 16
+    },
+    "yolo11l": {
+      "params_M": 25.4,
+      "avg_time_ms": 35.3,
+      "fps": 28.3,
+      "detections": 17
+    }
+  }
+}
